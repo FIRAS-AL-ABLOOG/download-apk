@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Poppins', 'Cairo', sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+
+.title-section {
+    max-width: 600px;
+    margin: 40px auto 20px auto;
+    text-align: center;
+}
+
+.title-section h1 {
+    color: #148693;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.title-section p {
+    color: #333;
+    direction: rtl;
+    line-height: 1.8;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+
+.container {
+    width: 100%;
+    max-width: 550px; 
+    background: #ffffff;
+    border-radius: 25px;
+    border: #dddddd73 solid 2px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+.images-gallery {
+    width: 100%;
+    height: 180px; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.img-box {
+    width: 20%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+
+.app-info {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.imagesapp {
+    margin: 0 auto 15px auto;
+    width: 110px;
+    height: 110px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.imagesapp img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h2 {
+    color: #2d2a2a;
+    font-size: 1.6rem;
+    text-transform: capitalize;
+}
+
+
+.download {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.download a {
+    text-decoration: none;
+    color: #fff;
+    background: #148693;
+    padding: 12px 40px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(20, 134, 147, 0.3);
+}
+
+
+.download a:hover {
+    background: #0f6670;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(20, 134, 147, 0.4);
+}
